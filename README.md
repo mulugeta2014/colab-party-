@@ -1,2 +1,5 @@
-# colab-party-
-Create collaboration party
+# colab Party for DSWB Project 
+##List of meembers 
+-Mike 
+-Laurah
+- Monsuer Luk
